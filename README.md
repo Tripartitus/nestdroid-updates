@@ -6,13 +6,16 @@ no workflows and no keys.
 
 ## Latest version
 
-**1.13.8** (versionCode 11308), published 2026-12-13.
+**1.13.9** (versionCode 11309), published 2026-12-13.
 
-- APK: `nestdroid-1.13.8.apk`
-- Size: 9,880,481 bytes
-- SHA-256: `c5b42d8e5f485faa3c7d0539909f708dc49ab618194e9bfcd1feb9c3d88bcc82`
+- APK: `nestdroid-1.13.9.apk`
+- Size: 9,879,825 bytes
+- SHA-256: `31b3c37536e3301973d1f9097693872177389157ae7254b86aefcd6c9e826b89`
 
-The APK is attached to the `v1.13.8` release of
+This release blocks screenshots and screen recording for the whole app,
+including guest app windows. There is no switch to allow them.
+
+The APK is attached to the `v1.13.9` release of
 `Tripartitus/nestdroid-releases`, which is where `latest.json` points. The app
 never looks at a file path, only at `apk.url` in `latest.json`, so the channel
 works the same way.
@@ -20,7 +23,7 @@ works the same way.
 `latest.json` is the only file the app reads. Its shape:
 
 ```json
-{"schema":"nestdroid/1","version":"1.13.8","versionCode":11308,"published":"2026-12-13","apk":{"url":"<https URL of the APK>","sha256":"<hash>","size":<bytes>},"notes":["..."]}
+{"schema":"nestdroid/1","version":"1.13.9","versionCode":11309,"published":"2026-12-13","apk":{"url":"<https URL of the APK>","sha256":"<hash>","size":<bytes>},"notes":["..."]}
 ```
 
 ## Install
