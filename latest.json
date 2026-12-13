@@ -1,0 +1,18 @@
+{
+  "schema": "nestdroid/1",
+  "version": "1.13.8",
+  "versionCode": 11308,
+  "published": "2026-12-13",
+  "apk": {
+    "url": "https://github.com/Tripartitus/nestdroid-releases/releases/download/v1.13.8/nestdroid-1.13.8.apk",
+    "sha256": "c5b42d8e5f485faa3c7d0539909f708dc49ab618194e9bfcd1feb9c3d88bcc82",
+    "size": 9880481
+  },
+  "notes": [
+    "Updates now come from this channel: one latest.json file and the signed APK.",
+    "Settings > Updates shows the current version, Check for updates, a status line, Download and install, and Allow installs when Android blocks unknown sources.",
+    "Tor Browser no longer starts a second main process, so a search no longer crashes with GeckoRuntime is shutting down.",
+    "Container proxy components are no longer exported to other apps.",
+    "The DS and GBA cores are back in the APK for arm64-v8a and x86_64."
+  ]
+}
