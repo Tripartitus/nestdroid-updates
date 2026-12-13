@@ -1,18 +1,18 @@
 {
   "schema": "nestdroid/1",
-  "version": "1.13.8",
-  "versionCode": 11308,
+  "version": "1.13.9",
+  "versionCode": 11309,
   "published": "2026-12-13",
   "apk": {
-    "url": "https://github.com/Tripartitus/nestdroid-releases/releases/download/v1.13.8/nestdroid-1.13.8.apk",
-    "sha256": "c5b42d8e5f485faa3c7d0539909f708dc49ab618194e9bfcd1feb9c3d88bcc82",
-    "size": 9880481
+    "url": "https://github.com/Tripartitus/nestdroid-releases/releases/download/v1.13.9/nestdroid-1.13.9.apk",
+    "sha256": "31b3c37536e3301973d1f9097693872177389157ae7254b86aefcd6c9e826b89",
+    "size": 9879825
   },
   "notes": [
-    "Updates now come from this channel: one latest.json file and the signed APK.",
-    "Settings > Updates shows the current version, Check for updates, a status line, Download and install, and Allow installs when Android blocks unknown sources.",
-    "Tor Browser no longer starts a second main process, so a search no longer crashes with GeckoRuntime is shutting down.",
-    "Container proxy components are no longer exported to other apps.",
-    "The DS and GBA cores are back in the APK for arm64-v8a and x86_64."
+    "Screenshots and screen recording are always blocked: no switch, no way to lift it.",
+    "Guest app windows and their dialogs are now forced to FLAG_SECURE too.",
+    "The recents preview of NestDroid is empty.",
+    "Settings > Updates shows the current version, Check for updates, Download and install and Allow installs.",
+    "Unchanged hardening, same signing key, so it installs over 1.13.8."
   ]
 }
