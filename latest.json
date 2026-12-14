@@ -1,25 +1,23 @@
 {
   "schema": "nestdroid/1",
-  "version": "1.14.2",
-  "versionCode": 11402,
+  "version": "1.14.3",
+  "versionCode": 11403,
   "published": "2026-12-14",
   "apk": {
-    "url": "https://github.com/Tripartitus/nestdroid-releases/releases/download/v1.14.2/nestdroid-1.14.2.apk",
-    "sha256": "53f038e3ee023546a77152c712e0f8821dd9e4ce4cd41bef07f5ca57b0f46bfe",
-    "size": 9894813
+    "url": "https://github.com/Tripartitus/nestdroid-releases/releases/download/v1.14.3/nestdroid-1.14.3.apk",
+    "sha256": "4c8675b64d193611a855dfc9c28d8e78f171e36753fdfdfab93de1cca285faea",
+    "size": 9898749
   },
   "notes": [
-    "Horizontal layout fixes: the side taskbar keeps its proportions on every screen.",
-    "Windows re-flow when you resize them, so a wide window fills the width and a narrow one keeps one column.",
-    "Buttons keep a readable label on every accent colour.",
-    "The portrait dock shows the clock and every app without cutting the last one.",
-    "Same signing key, so it installs over 1.14.1 and keeps your data."
+    "Downloads from guest Android and Wine apps stay inside NestDroid and appear in Files under their own folder, not in the phone's Download folder.",
+    "A finished container download is sealed like a NestDroid browser download.",
+    "A second file with the same name gets a number; a full disk fails with a clear message.",
+    "Same signing key, so it installs over 1.14.2 and keeps your data."
   ],
   "notesSv": [
-    "Horisontella layoutfixar: sidopanelens proportioner stämmer på alla skärmar.",
-    "Fönster flödar om när du ändrar storlek, så ett brett fönster fyller bredden och ett smalt behåller en kolumn.",
-    "Knappar har en läsbar etikett på alla accentfärger.",
-    "Porträttfältet visar klockan och alla appar utan att skära av den sista.",
-    "Samma signeringsnyckel, så den installeras över 1.14.1 och behåller dina data."
+    "Nedladdningar från gäst-Android och Wine-appar stannar i NestDroid och visas i Files under sin egen mapp, inte i telefonens Download-mapp.",
+    "En färdig nedladdning från en behållare förseglas som en nedladdning från NestDroid-webbläsaren.",
+    "En andra fil med samma namn får en siffra; full disk ger ett tydligt meddelande.",
+    "Samma signeringsnyckel, så den installeras över 1.14.2 och behåller dina data."
   ]
 }
