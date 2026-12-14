@@ -1,23 +1,25 @@
 {
   "schema": "nestdroid/1",
-  "version": "1.14.3",
-  "versionCode": 11403,
+  "version": "1.14.4",
+  "versionCode": 11404,
   "published": "2026-12-14",
   "apk": {
-    "url": "https://github.com/Tripartitus/nestdroid-releases/releases/download/v1.14.3/nestdroid-1.14.3.apk",
-    "sha256": "4c8675b64d193611a855dfc9c28d8e78f171e36753fdfdfab93de1cca285faea",
-    "size": 9898749
+    "url": "https://github.com/Tripartitus/nestdroid-releases/releases/download/v1.14.4/nestdroid-1.14.4.apk",
+    "sha256": "e20baaee940363953c4bac6b9b69cd5f6ead7092f837bdab04741570b91148b1",
+    "size": 9899237
   },
   "notes": [
-    "Downloads from guest Android and Wine apps stay inside NestDroid and appear in Files under their own folder, not in the phone's Download folder.",
-    "A finished container download is sealed like a NestDroid browser download.",
-    "A second file with the same name gets a number; a full disk fails with a clear message.",
-    "Same signing key, so it installs over 1.14.2 and keeps your data."
+    "The desktop now shows every icon each time the app opens.",
+    "The grid grows so each app gets its own cell, even in landscape.",
+    "An icon that shared a cell moves to a free cell instead of disappearing.",
+    "An empty saved desktop fills again.",
+    "Same signing key, so it installs over 1.14.3 and keeps your data."
   ],
   "notesSv": [
-    "Nedladdningar från gäst-Android och Wine-appar stannar i NestDroid och visas i Files under sin egen mapp, inte i telefonens Download-mapp.",
-    "En färdig nedladdning från en behållare förseglas som en nedladdning från NestDroid-webbläsaren.",
-    "En andra fil med samma namn får en siffra; full disk ger ett tydligt meddelande.",
-    "Samma signeringsnyckel, så den installeras över 1.14.2 och behåller dina data."
+    "Skrivbordet visar nu alla ikoner varje gång appen öppnas.",
+    "Rutnätet växer så att varje app får en egen ruta, även i liggande läge.",
+    "En ikon som delade ruta med en annan flyttas till en ledig ruta i stället för att försvinna.",
+    "Ett tomt sparat skrivbord fylls igen.",
+    "Samma signeringsnyckel, så den installeras över 1.14.3 och behåller dina data."
   ]
 }
