@@ -6,16 +6,18 @@ no workflows and no keys.
 
 ## Latest version
 
-**1.13.9** (versionCode 11309), published 2026-12-13.
+**1.14.0** (versionCode 11400), published 2026-12-14.
 
-- APK: `nestdroid-1.13.9.apk`
-- Size: 9,879,825 bytes
-- SHA-256: `31b3c37536e3301973d1f9097693872177389157ae7254b86aefcd6c9e826b89`
+- APK: `nestdroid-1.14.0.apk`
+- Size: 9,882,061 bytes
+- SHA-256: `ec8b3d3567fad782446be9dadc714079691e45276b080e61218e975a14192536`
 
-This release blocks screenshots and screen recording for the whole app,
-including guest app windows. There is no switch to allow them.
+This release adds horizontal orientation and wide layouts. **Settings > Screen**
+picks Horizontal or Vertical. The taskbar follows the screen shape: right edge in
+horizontal, bottom in vertical. Notes, Music, Clock and Calculator use a two-part
+layout on a wide screen.
 
-The APK is attached to the `v1.13.9` release of
+The APK is attached to the `v1.14.0` release of
 `Tripartitus/nestdroid-releases`, which is where `latest.json` points. The app
 never looks at a file path, only at `apk.url` in `latest.json`, so the channel
 works the same way.
@@ -23,7 +25,7 @@ works the same way.
 `latest.json` is the only file the app reads. Its shape:
 
 ```json
-{"schema":"nestdroid/1","version":"1.13.9","versionCode":11309,"published":"2026-12-13","apk":{"url":"<https URL of the APK>","sha256":"<hash>","size":<bytes>},"notes":["..."]}
+{"schema":"nestdroid/1","version":"1.14.0","versionCode":11400,"published":"2026-12-14","apk":{"url":"<https URL of the APK>","sha256":"<hash>","size":<bytes>},"notes":["..."]}
 ```
 
 ## Install
@@ -40,3 +42,10 @@ works the same way.
 Every APK for this channel is signed with the same NestDroid Release key, so an
 update installs over the old version and keeps its data. A build signed with
 another key is refused.
+
+## Links
+
+- App information, screenshots and the newest APK: [Tripartitus/nestdroid-releases](https://github.com/Tripartitus/nestdroid-releases)
+- Developer: Cabelotus
+
+NestDroid is free. If it is useful to you, you can buy me a coffee: https://buymeacoffee.com/cabelotus
