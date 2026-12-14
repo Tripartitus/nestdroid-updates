@@ -1,18 +1,17 @@
 {
   "schema": "nestdroid/1",
-  "version": "1.13.9",
-  "versionCode": 11309,
-  "published": "2026-12-13",
+  "version": "1.14.0",
+  "versionCode": 11400,
+  "published": "2026-12-14",
   "apk": {
-    "url": "https://github.com/Tripartitus/nestdroid-releases/releases/download/v1.13.9/nestdroid-1.13.9.apk",
-    "sha256": "31b3c37536e3301973d1f9097693872177389157ae7254b86aefcd6c9e826b89",
-    "size": 9879825
+    "url": "https://github.com/Tripartitus/nestdroid-releases/releases/download/v1.14.0/nestdroid-1.14.0.apk",
+    "sha256": "ec8b3d3567fad782446be9dadc714079691e45276b080e61218e975a14192536",
+    "size": 9882061
   },
   "notes": [
-    "Screenshots and screen recording are always blocked: no switch, no way to lift it.",
-    "Guest app windows and their dialogs are now forced to FLAG_SECURE too.",
-    "The recents preview of NestDroid is empty.",
-    "Settings > Updates shows the current version, Check for updates, Download and install and Allow installs.",
-    "Unchanged hardening, same signing key, so it installs over 1.13.8."
+    "Horizontal orientation and wide layouts. Settings > Screen picks Horizontal or Vertical.",
+    "The taskbar follows the screen shape: right edge in horizontal, bottom in vertical.",
+    "Landscape windows open wider, and Notes, Music, Clock and Calculator use a two-part layout.",
+    "Same signing key, so it installs over 1.13.8 and 1.13.9 and keeps your data."
   ]
 }
