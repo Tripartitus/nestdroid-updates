@@ -6,18 +6,18 @@ no workflows and no keys.
 
 ## Latest version
 
-**1.14.0** (versionCode 11400), published 2026-12-14.
+**1.14.2** (versionCode 11402), published 2026-12-14.
 
-- APK: `nestdroid-1.14.0.apk`
-- Size: 9,882,061 bytes
-- SHA-256: `ec8b3d3567fad782446be9dadc714079691e45276b080e61218e975a14192536`
+- APK: `nestdroid-1.14.2.apk`
+- Size: 9,894,813 bytes
+- SHA-256: `53f038e3ee023546a77152c712e0f8821dd9e4ce4cd41bef07f5ca57b0f46bfe`
 
-This release adds horizontal orientation and wide layouts. **Settings > Screen**
-picks Horizontal or Vertical. The taskbar follows the screen shape: right edge in
-horizontal, bottom in vertical. Notes, Music, Clock and Calculator use a two-part
-layout on a wide screen.
+This release fixes the horizontal layout: the side taskbar keeps its
+proportions, windows re-flow while you resize them, buttons keep a readable
+label on every accent colour, and the portrait dock shows its clock and every
+app whole.
 
-The APK is attached to the `v1.14.0` release of
+The APK is attached to the `v1.14.2` release of
 `Tripartitus/nestdroid-releases`, which is where `latest.json` points. The app
 never looks at a file path, only at `apk.url` in `latest.json`, so the channel
 works the same way.
@@ -25,7 +25,7 @@ works the same way.
 `latest.json` is the only file the app reads. Its shape:
 
 ```json
-{"schema":"nestdroid/1","version":"1.14.0","versionCode":11400,"published":"2026-12-14","apk":{"url":"<https URL of the APK>","sha256":"<hash>","size":<bytes>},"notes":["..."]}
+{"schema":"nestdroid/1","version":"1.14.2","versionCode":11402,"published":"2026-12-14","apk":{"url":"<https URL of the APK>","sha256":"<hash>","size":<bytes>},"notes":["..."],"notesSv":["..."]}
 ```
 
 ## Install
