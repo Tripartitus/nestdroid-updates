@@ -9,17 +9,17 @@
     "size": 9899237
   },
   "notes": [
-    "The desktop now shows every icon each time the app opens.",
-    "The grid grows so each app gets its own cell, even in landscape.",
-    "An icon that shared a cell moves to a free cell instead of disappearing.",
-    "An empty saved desktop fills again.",
-    "Same signing key, so it installs over 1.14.3 and keeps your data."
+    "The desktop now shows every app icon each time NestDroid opens.",
+    "Every icon keeps its own place, even in landscape.",
+    "An icon that shared a place with another now moves to a free place.",
+    "An empty desktop fills again.",
+    "Installs over 1.14.3 and keeps your data."
   ],
   "notesSv": [
-    "Skrivbordet visar nu alla ikoner varje gång appen öppnas.",
-    "Rutnätet växer så att varje app får en egen ruta, även i liggande läge.",
-    "En ikon som delade ruta med en annan flyttas till en ledig ruta i stället för att försvinna.",
-    "Ett tomt sparat skrivbord fylls igen.",
-    "Samma signeringsnyckel, så den installeras över 1.14.3 och behåller dina data."
+    "Skrivbordet visar nu alla appikoner varje gång NestDroid öppnas.",
+    "Varje ikon har sin egen plats, även i liggande läge.",
+    "En ikon som delade plats med en annan flyttas nu till en ledig plats.",
+    "Ett tomt skrivbord fylls igen.",
+    "Installerar över 1.14.3 och behåller dina data."
   ]
 }
