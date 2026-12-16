@@ -22,7 +22,7 @@ Updates install over the old version and keep your data.
 
 ## Links
 
-- App information, screenshots and the newest APK: [Tripartitus/nestdroid-releases](https://github.com/Tripartitus/nestdroid-releases)
+- App information, screenshots and the newest APK: [cabelotus/nestdroid-releases](https://github.com/cabelotus/nestdroid-releases)
 - Developer: Cabelotus
 
 NestDroid is free. If it is useful to you, you can buy me a coffee: https://buymeacoffee.com/cabelotus
